@@ -1,5 +1,9 @@
 #EXTM3U
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA
+https://fala.futvivosk.com/tudnmx/tracks-v1a1/mono.m3u8?ip=190.124.153.58&token=786baf996ef0c69f2786cd4cedfb13d67e95cef6-79-1796104813-1796050813
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",HBO FAMILY2 
 http://181.115.239.66:8000/play/a04v/index.m3u8?hls
 
