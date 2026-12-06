@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA
+https://65.envivosenhd.beer/espn1cl/mono.m3u8?token=0f3c7daf1825c0d45b97fa1469ff1ff89428f829-2b-1796609742-1796591742
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",TN PRUEBA
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
