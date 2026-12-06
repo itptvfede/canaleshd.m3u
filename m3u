@@ -1,13 +1,13 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA9
+http://miotv.cc:8080/tanogrijalva/MfBQu2PVwt/273599
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA8
 http://miotv.cc:8080/tanogrijalva/MfBQu2PVwt/273599
 
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",TN PRUEBA
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA37
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
