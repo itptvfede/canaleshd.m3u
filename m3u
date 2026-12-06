@@ -4,10 +4,8 @@
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
 
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA3
-https://5.ftlly.com/espnpremium/mono.m3u8?token=eeef4a0b9b03e89e3e40b7d9bd6087f3f9842c3b-5d-1796604491-1796586491
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA37
+https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",HBO FAMILY2 
 http://181.115.239.66:8000/play/a04v/index.m3u8?hls
