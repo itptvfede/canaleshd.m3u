@@ -1,7 +1,9 @@
 #EXTM3U
 
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA00
-https://myultratv.com:8080/994515340tv/gh58aa0p/281184
+https://myultratv.com:8080/live/994515340tv/gh58aa0p/281184.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA9
 https://razen.futvivosk.com:443/fanatiz1/tracks-v1a1/mono.m3u8?ip=45.178.1.230&token=4897ffb84b9ccfd77a23796e18032399293fbde8-be-1796640243-1796586243
