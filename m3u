@@ -1,9 +1,5 @@
 #EXTM3U
 
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",PRUEBA
-https://m.youtube.com/watch?v=yGLVhAklLyM
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE3
 https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
 
