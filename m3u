@@ -1,7 +1,8 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE5
-https://gateway33.vaughnsoft.net/vl/peliculas_moe.flv
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE3
+https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",THE SIMPSONS OP5
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
