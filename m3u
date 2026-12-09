@@ -1,10 +1,11 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",LATINA PRUEBA
+https://dai.google.com/linear/hls/pa/event/oYQGDqEGTmGdHE_fz9oLlg/stream/f7a40b2a-5021-438d-bd1f-2044a3ab28d5:SCL2/variant/dca78385fa6e9d55f2ddb5fe349781a5/bandwidth/865690.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",THE SIMPSONS OP5
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
-
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA9
 https://razen.futvivosk.com:443/fanatiz1/tracks-v1a1/mono.m3u8?ip=45.178.1.230&token=4897ffb84b9ccfd77a23796e18032399293fbde8-be-1796640243-1796586243
