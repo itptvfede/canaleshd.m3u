@@ -1,7 +1,9 @@
 #EXTM3U
 
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE8
 http://simida.cjmpxylza.com/live/cyx-C9EB0B2644979328E598EAFED311/cyx-C9EB0B2644979328E598EAFED311_xycjm4_665950537.ts
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE
 https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
