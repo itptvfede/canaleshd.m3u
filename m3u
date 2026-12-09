@@ -1,11 +1,12 @@
 #EXTM3U
 
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",C
 https://99.envivos85x.beer/beines/mono.m3u8?token=6fd60ce36028b5aee8fa062831c3e31838adf97e-1b-1796853038-1796835038
 
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE3
 https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",THE SIMPSONS OP5
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
