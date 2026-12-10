@@ -10,9 +10,8 @@ https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",THE SIMPSONS OP5
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
 
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",TELEFE
-http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/272043.m3u8
+http://chile.latamgo.xyz:80/play/8CKwIGQYmFJ1Gb436sz3q-tPCI-Wb_rT_x_M1RPMmMPB2WmtpdY9dwLacAuc7FL3/m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",TN PRUEBA
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
