@@ -11,8 +11,8 @@ https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",PRUEBA9
-https://razen.futvivosk.com:443/fanatiz1/tracks-v1a1/mono.m3u8?ip=45.178.1.230&token=4897ffb84b9ccfd77a23796e18032399293fbde8-be-1796640243-1796586243
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",TELEFE
+http://miotv.cc:8080/live/tanogrijalva/MfBQu2PVwt/272043.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",TN PRUEBA
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
