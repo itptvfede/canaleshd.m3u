@@ -1,19 +1,19 @@
 #EXTM3U
 
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DgG00X3Z/tn.jpg" group-title="NOTICIAS NUEVA",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0j1s9ts1/CRONICATV.png" group-title="NOTICIAS NUEVA",CRONICA NOTICIAS
 http://181.115.239.66:8000/play/a02r/index.m3u8?hls
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/cXhmjHGY/canal26.png" group-title="NOTICIAS NUEVA",CANAL 26 NOTICIAS
 https://g5.proy-hor.transport.edge-access.net:443/a05/ngrp:canal26-100188_all/canal26-100188_480p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fYJwGKLS/sony.png" group-title="CINE NUEVA",SONY CHANNEL 
 http://181.209.38.115:8000/play/a016/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Pvgs4HCc/cinemax.png" group-title="CINE NUEVA",CINEMAX
+http://181.115.239.66:8000/play/a03c/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/BHJDP31p/chavo3.jpg" group-title="24/7",EL CHAVO
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
@@ -26,9 +26,6 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",MEGA SIMPSONS
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_simpsons.flv
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINEMAX
-http://181.115.239.66:8000/play/a03c/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="24/7",CINE3
 https://gateway33.vaughnsoft.net/vl/peliculas_moe.m3u8
