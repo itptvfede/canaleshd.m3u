@@ -7,7 +7,7 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0j1s9ts1/CRONICATV.png" group-title="NOTICIAS NUEVA",CRONICA NOTICIAS
 http://181.115.239.66:8000/play/a02r/index.m3u8?hls
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/cXhmjHGY/canal26.png" group-title="ARG NOTICIAS NUEVA",CANAL 26 NOTICIAS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cXhmjHGY/canal26.png" group-title="NOTICIAS NUEVA",CANAL 26 NOTICIAS
 https://g5.proy-hor.transport.edge-access.net:443/a05/ngrp:canal26-100188_all/canal26-100188_480p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fYJwGKLS/sony.png" group-title="CINE NUEVA",SONY CHANNEL 
