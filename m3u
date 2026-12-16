@@ -15,8 +15,10 @@ https://g5.proy-hor.transport.edge-access.net:443/a05/ngrp:canal26-100188_all/ca
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fYJwGKLS/sony.png" group-title="CINE NUEVA",SONY CHANNEL 
 http://181.209.38.115:8000/play/a016/index.m3u8
 
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Pvgs4HCc/cinemax.png" group-title="CINE NUEVA",CINEMAX
 http://181.115.239.66:8000/play/a03c/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWcLn1Dd/hbo-family.jpg" group-title="CINE NUEVA",HBO FAMILY 
 http://181.115.239.66:8000/play/a04v/index.m3u8?hls
