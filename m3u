@@ -1,7 +1,8 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DgG00X3Z/tn.jpg" group-title="NOTICIAS NUEVA",TELEFE
-http://starlatino.tv:8880/Sergioiptv2026/PWayqvCEJaj8/490458
+http://starlatino.tv:8880/live/Sergioiptv2026/PWayqvCEJaj8/490458.ts
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DgG00X3Z/tn.jpg" group-title="NOTICIAS NUEVA",LATINA PERU
 https://jireh-1-hls-video-br-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream3/chunks.m3u8?dpssid=b2652957933698e6efe6931e&sid=9210e75d88a9afc4f47b3609&ndvc=0
