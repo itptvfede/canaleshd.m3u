@@ -1,7 +1,11 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/h1shBHyK/latina.png" group-title="NOTICIAS NUEVA",LATINA PERU
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",ELTRECE
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/h1shBHyK/latina.png" group-title="VARIOS NUEVA",LATINA PERU
 https://jireh-1-hls-video-br-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream3/chunks.m3u8?dpssid=b2652957933698e6efe6931e&sid=9210e75d88a9afc4f47b3609&ndvc=0
 
 
@@ -137,9 +141,6 @@ http://201.190.34.254:8001/play/a017/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DfqW0YLJ/hbofamily.png" group-title="CINE",HBO FAMILY 000
 http://190.7.19.197:9000/play/a01m/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="ARGENTINA",ELTRECE
-https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DfqW0YLJ/hbofamily.png" group-title="CINE",HBO FAMILY
 http://201.190.41.246:8000/play/a00a/index.m3u8
