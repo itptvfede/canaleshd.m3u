@@ -1,5 +1,10 @@
 #EXTM3U
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",DESPEDIDA
+https://11.ftlly.com/espn/mono.m3u8?token=f6e3553bdc40f68b9d718b6d3969472abc09b413-1a-1797823395-1797805395
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",ELTRECE
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
