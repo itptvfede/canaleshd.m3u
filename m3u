@@ -1,9 +1,11 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4wDS3SJ7/space.png" group-title="NUEVA CINE",SPACE
+http://181.224.255.210:8001/play/a0ma/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/m5VnPXsG/adul.png" group-title="NUEVA INFANTILES",Adult Swim
 http://181.224.255.210:8001/play/a0q8/index.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pv3h0t33/DSPORTS.png" group-title="NUEVA DEPORTES",DIRECTV SPORTS
 http://181.224.255.210:8001/play/a0s8/index.m3u8
