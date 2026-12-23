@@ -1,11 +1,5 @@
 #EXTM3U
 
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0xr0LVc/TYC.jpg" group-title="NUEVA DEPORTES",ALF
-http://45.4.3.177:9999/play/a0fv
-https://ccf.center:8444/PepinP5529/ad554585fbe6/233521
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0xr0LVc/TYC.jpg" group-title="NUEVA DEPORTES",TYC
 http://45.4.3.177:9999/play/a0fv
 
