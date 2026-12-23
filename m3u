@@ -5,8 +5,10 @@
 https://1.ftlly.com/espn3/mono.m3u8?token=e9225966739c097630e63c5c33620f4b2e79cee0-1d-1798041543-1798023543
 
 
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0xr0LVc/TYC.jpg" group-title="NUEVA DEPORTES",TYC
 http://45.4.3.177:9999/play/a0fv
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/m5VnPXsG/adul.png" group-title="NUEVA INFANTILES",Adult Swim
 http://181.224.255.210:8001/play/a0q8/index.m3u8
