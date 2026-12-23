@@ -1,14 +1,7 @@
 #EXTM3U
 
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0xr0LVc/TYC.jpg" group-title="NUEVA DEPORTES",EVENTOS
-https://1.ftlly.com/espn3/mono.m3u8?token=e9225966739c097630e63c5c33620f4b2e79cee0-1d-1798041543-1798023543
-
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0xr0LVc/TYC.jpg" group-title="NUEVA DEPORTES",TYC
 http://45.4.3.177:9999/play/a0fv
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/m5VnPXsG/adul.png" group-title="NUEVA INFANTILES",Adult Swim
 http://181.224.255.210:8001/play/a0q8/index.m3u8
@@ -16,10 +9,8 @@ http://181.224.255.210:8001/play/a0q8/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pv3h0t33/DSPORTS.png" group-title="NUEVA DEPORTES",DIRECTV SPORTS
 http://181.224.255.210:8001/play/a0s8/index.m3u8
 
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jPc8HRz0/EUROPA.jpg" group-title="NUEVA CINE",EUROPA EUROPA
 http://181.224.255.210:8001/play/a0qx/index.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",ELTRECE
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
