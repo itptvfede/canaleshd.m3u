@@ -1,12 +1,19 @@
 #EXTM3U
 
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",TELEFE PRUEBA
+https://us-b4-p-e-zs14.cdn.mdstrm.com/live-stream-gdai/6a024684fd4ca6a938f3a118/linear/hls/pa/event/ZTApTmdVQWOhwTvIXtIGXQ/stream/c540a2a8-2af6-44b9-a2ea-7af032972cb6:SCL2/master.m3u8?aid=69dfb44d09ecc98dc876969f&uid=VMIuKTGHWcecF9rx3qGtc2PLSqHapUEg&sid=h9mMfpiC6oBwa5sEQLWnGz5lmP3ECvkk&pid=GL8ukrzFwUVJHYfajsbfYTmO6Pp3qfNS&pid_dvr=KVQorK5TuWO3s4KiCSrTdKB2HZDD4BVl&ref=https%3A%2F%2Fwww.mitelefe.com%2F&without_cookies=false&listenerid=&dnt=true&access_token=7aROsgGHieWvK0ERoFvtfxBC8WzA6DM0zEwWMTEet3dol4JRCLDmld4Qku1HIQdXdgLBCg5jLgG&adInsertionGoogleStreamId=c540a2a8-2af6-44b9-a2ea-7af032972cb6%3ASCL2&CMCD=cid%3D%226a024684fd4ca6a938f3a118%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22GL8ukrzFwUVJHYfajsbfYTmO6Pp3qfNS%22%2Csu&es=us-b4-p-e-zs14.cdn.mdstrm.com&ote=1798238582090&ot=woI30fppkeO2nFnHCkKU6A&proto=https&pz=us
+
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",A24
 https://g5.mc-hor.transport.edge-access.net:443/a12/ngrp:a24-100056_all/a24-100056_240p.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",ELSIETE
 https://g2.vxral-hor.transport.edge-access.net:443/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_360p.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0xr0LVc/TYC.jpg" group-title="NUEVA DEPORTES",TYC
