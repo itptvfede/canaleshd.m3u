@@ -1,15 +1,7 @@
 #EXTM3U
 
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",FOX KIDS
-https://foxkids2020.jahh19channel.xyz/?fbclid=IwdGRjcAWbVo5jbGNrBZtWeWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfJo3QjEjUCKEEzyyyz-cYWjqdUFLBJwV-G3VZ3lal0MeJgtVGIBijrOoZ7eA_aem_Zi_oR4tcCxySSe2CnBqlNw
-
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",A24
 https://g5.mc-hor.transport.edge-access.net:443/a12/ngrp:a24-100056_all/a24-100056_240p.m3u8
-
-
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgSqn3By/trece.jpg" group-title="VARIOS NUEVA",ELSIETE
 https://g2.vxral-hor.transport.edge-access.net:443/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_360p.m3u8
