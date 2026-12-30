@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="NUEVA 24/7",PRUEBA
+https://2.ftlly.com/disney2/mono.m3u8?token=244726f61924e2d0f775ea3c9c8c289ea47b0565-80-1798676786-1798658786
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3MVm0DG/SIMPSONS.jpg" group-title="NUEVA 24/7",SIMPSONS
 https://gateway33.vaughnsoft.net/vl/mega_simpsons.m3u8
